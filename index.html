@@ -96,8 +96,9 @@ footer a{color:var(--sub)}
 .pios{font-size:13px;background:#fff6dc;border:1px solid #ecd9a0;padding:8px 12px;border-radius:4px;margin-top:10px}
 .hide{display:none!important}
 </style>
-<!--FAQ--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "なぜ「3つ」だけなの？", "acceptedAnswer": {"@type": "Answer", "text": "やることを全部並べると、どれから手をつけるか迷って疲れてしまいます。今日かならず終わらせたいことを3つに絞ると、終わったときの達成感も大きく、毎日続けやすくなります。"}}, {"@type": "Question", "name": "終わらなかったことはどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "翌日に開くと「昨日の残り」が表示され、ボタン1つで今日の3つに持ち越せます。"}}, {"@type": "Question", "name": "誕生日の「あと何日」は毎年続きますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。記念日・誕生日は毎年くる日として登録され、過ぎると自動で来年までの日数に変わります。生まれ年や始まった年を入れると年齢や「〇周年」も表示します。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザの中だけです。ブラウザのデータを消すと消えるため、ときどきバックアップを保存してください。"}}]}</script><!--/FAQ-->
+<!--FAQ--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "なぜ「3つ」だけなの？", "acceptedAnswer": {"@type": "Answer", "text": "やることを全部並べると、どれから手をつけるか迷って疲れてしまいます。今日かならず終わらせたいことを3つに絞ると、終わったときの達成感も大きく、毎日続けやすくなります。"}}, {"@type": "Question", "name": "終わらなかったことはどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "翌日に開くと「昨日の残り」が表示され、ボタン1つで今日の3つに持ち越せます。"}}, {"@type": "Question", "name": "誕生日の「あと何日」は毎年続きますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。記念日・誕生日は毎年くる日として登録され、過ぎると自動で来年までの日数に変わります。生まれ年や始まった年を入れると年齢や「〇周年」も表示します。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザの中だけです。ブラウザのデータを消すと消えるため、ときどきバックアップを保存してください。"}}, {"@type": "Question", "name": "3つより多いときはどうすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "4つ目からは書けません。1つ終わってから次を考えるか、「資料を作る」を「資料の1ページ目を書く」のように小さくして、今日の分だけを入れてください。"}}, {"@type": "Question", "name": "過ぎた予定は消えますか？", "acceptedAnswer": {"@type": "Answer", "text": "カウントダウンは、当日を過ぎて3日たつと一覧から消えます。記念日は毎年くり返すので消えません。"}}, {"@type": "Question", "name": "2月29日の記念日は？", "acceptedAnswer": {"@type": "Answer", "text": "うるう年でない年は、2月28日を記念日として数えます。"}}, {"@type": "Question", "name": "朝の通知には何が出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "6時から9時のあいだで選んだ時刻に、近づいている予定や記念日、連絡する人の名前を知らせます。"}}]}</script><!--/FAQ-->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "今日の段取り", "url": "https://dandori.hibitool.com/", "description": "今日やることを3つだけ決めて、締め切りやイベントまで「あと何日」、誕生日・記念日、しばらく連絡していない人をまとめて確認できる1画面の段取り帳。終わらなかったことは翌日に持ち越せます。無料・登録不要、データはこの端末の中だけ。", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+<style>.tsukaikata ol,.tsukaikata ul{margin:4px 0 14px;padding-left:1.5em}.tsukaikata li{margin:5px 0;line-height:1.75}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -161,7 +162,20 @@ footer a{color:var(--sub)}
     </div>
   </div>
 
-  <section class="read">
+  <section class="tsukaikata read">
+    <h2 style="margin-top:14px">今日の段取りの使い方</h2>
+    <ol>
+      <li>朝か前の晩に、今日かならず終わらせたいことを3つまで書きます。</li>
+      <li>終わったものから印を付けます。残った分は、翌日に「今日に持ち越す」を押すと引き継げます。</li>
+      <li>試験や旅行、支払いの期限は、カウントダウンに入れます。</li>
+      <li>誕生日や結婚記念日は記念日に、しばらく話していない人は「連絡する人」に入れます。</li>
+    </ol>
+    <h2>こんなときに便利</h2>
+    <ul>
+      <li><b>やることが多くて手が止まるとき</b>：思いつくままに書き出したあと、「今日でなければ困るもの」だけを3つ選びます。残りは明日の候補にすれば、目の前の1つに集中できます。</li>
+      <li><b>締切が2つ以上重なるとき</b>：「あと何日」が並ぶので、近いものと重いものの両方が見えます。カレンダーの日付だけより、残り時間を実感しやすくなります。</li>
+      <li><b>家族や友人への連絡が途切れがちなとき</b>：連絡の間隔を1週間から半年まで選べます。両親は2週間、昔の同僚は3か月のように決めておくと、間が空きすぎる前に思い出せます。</li>
+    </ul>
     <h2 style="margin-top:14px">よくある質問</h2>
     <dl class="faq">
       <dt>なぜ「3つ」だけなの？</dt>
@@ -172,6 +186,14 @@ footer a{color:var(--sub)}
       <dd>はい。記念日・誕生日は毎年くる日として登録され、過ぎると自動で来年までの日数に変わります。生まれ年や始まった年を入れると年齢や「〇周年」も表示します。</dd>
       <dt>データはどこに保存されますか？</dt>
       <dd>この端末のブラウザの中だけです。ブラウザのデータを消すと消えるため、ときどきバックアップを保存してください。</dd>
+      <dt>3つより多いときはどうすればいいですか？</dt>
+      <dd>4つ目からは書けません。1つ終わってから次を考えるか、「資料を作る」を「資料の1ページ目を書く」のように小さくして、今日の分だけを入れてください。</dd>
+      <dt>過ぎた予定は消えますか？</dt>
+      <dd>カウントダウンは、当日を過ぎて3日たつと一覧から消えます。記念日は毎年くり返すので消えません。</dd>
+      <dt>2月29日の記念日は？</dt>
+      <dd>うるう年でない年は、2月28日を記念日として数えます。</dd>
+      <dt>朝の通知には何が出ますか？</dt>
+      <dd>6時から9時のあいだで選んだ時刻に、近づいている予定や記念日、連絡する人の名前を知らせます。</dd>
     </dl>
   </section>
 </main>
